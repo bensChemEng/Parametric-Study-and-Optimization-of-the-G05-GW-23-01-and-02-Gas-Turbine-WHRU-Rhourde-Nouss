@@ -131,7 +131,7 @@ In every figure the red curve is Ė_destruc (left axis), the blue curve is η_ex
 
 The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
-<img src="images/1_gas_flow_variation.png" alt="1 - Gas flow rate variation" width="900">
+<img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="500">
 
 | Point | Gas flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
@@ -147,7 +147,7 @@ The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
 The heating oil flow was varied by −20% to +20% around 202.78 kg/s, with the oil-side film coefficient recalculated at each flow.
 
-<img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="900">
+<img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="500">
 
 | Point | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
