@@ -135,7 +135,7 @@ The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
 The heating oil flow was varied by −20% to +20% around 202.78 kg/s, with the oil-side film coefficient recalculated at each flow.
 
-![2 - Oil flow rate variation](images/2_oil_flow_variation.png)
+![2 - Oil flow rate variation](images/2_oil_flow_variation.png.png)
 
 | Point | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
