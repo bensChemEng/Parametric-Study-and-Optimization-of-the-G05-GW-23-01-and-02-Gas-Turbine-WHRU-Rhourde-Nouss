@@ -18,7 +18,7 @@
 
 - [Overview](#overview)
 - [Methods](#methods)
-- [Key Results with figures](#key-results-with-figures)
+- [Key Results](#key-results)
   - [1 - Gas flow rate](#1---gas-flow-rate-variation)
   - [2 - Oil flow rate](#2---oil-flow-rate-variation)
   - [3 - Gas inlet temperature](#3---gas-inlet-temperature-variation)
