@@ -119,7 +119,7 @@ In every figure the red curve is Ė_destruc (left axis), the blue curve is η_ex
 
 The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
-![1 - Gas flow rate variation](images/1_gas_flow_variation.png)
+![1 - Gas flow rate variation](images/1_gas_flow_variation.png.png)
 
 | Point | Gas flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
