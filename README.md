@@ -153,7 +153,7 @@ Lowering the oil flow improves the exergy efficiency, but it raises the oil outl
 
 The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 
-![3 - Gas inlet temperature variation](images/3_gas_inlet_temperature_variation.png)
+![3 - Gas inlet temperature variation](images/3_gas_inlet_temperature_variation.png.png)
 
 | Point | Gas inlet T | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 
 The reference temperature was varied from 5 to 45 °C around 25 °C. Only the reference state changes; the heat transfer calculation is the same in every case.
 
-![4 - Reference temperature T0 variation](images/4_reference_temperature_T0_variation.png)
+![4 - Reference temperature T0 variation](images/4_reference_temperature_T0_variation.png.png)
 
 | Point | T0 | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ The reported exergy efficiency should therefore always be quoted together with t
 
 The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil flow follows from the power law with n = 2, and the heat transfer chain was recalculated at each point.
 
-![7 - Oil pressure drop variation](images/5_oil_pressure_drop_variation.png)
+![7 - Oil pressure drop variation](images/5_oil_pressure_drop_variation.png.png)
 
 | Point | ΔP (kPa) | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|---|
