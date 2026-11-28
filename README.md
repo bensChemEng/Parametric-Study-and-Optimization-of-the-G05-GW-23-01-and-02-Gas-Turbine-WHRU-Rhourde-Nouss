@@ -187,7 +187,7 @@ The reported exergy efficiency should therefore always be quoted together with t
 
 The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil flow follows from the power law with n = 2, and the heat transfer chain was recalculated at each point.
 
-![7 - Oil pressure drop variation](images/7_oil_pressure_drop_variation.png)
+![7 - Oil pressure drop variation](images/5_oil_pressure_drop_variation.png)
 
 | Point | ΔP (kPa) | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|---|
