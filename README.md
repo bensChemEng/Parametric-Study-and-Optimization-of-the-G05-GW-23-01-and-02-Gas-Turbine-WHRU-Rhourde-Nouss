@@ -123,7 +123,7 @@ What was recalculated in each study:
 - Ė_destruc = ΔĖx_gas − ΔĖx_oil, and the gas and oil exergy changes were checked for the expected scaling with duty and temperatures.
 - Trends were compared with closed-form expectations: η_Th ∝ 1/(T_g,in − T0) at fixed Q, and Ė_destruc linear in T0 with a small constant pressure term.
 
-## Key Results with figures
+## Key Results
 
 In every figure the red curve is Ė_destruc (left axis), the blue curve is η_ex and the green curve is η_Th (right axis).
 
