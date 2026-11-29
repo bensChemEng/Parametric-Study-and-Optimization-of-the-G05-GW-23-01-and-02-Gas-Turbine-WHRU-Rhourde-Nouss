@@ -23,7 +23,7 @@
   - [2 - Oil flow rate](#2---oil-flow-rate-variation)
   - [3 - Gas inlet temperature](#3---gas-inlet-temperature-variation)
   - [4 - Reference temperature T0](#4---reference-temperature-t0-variation)
-  - [5 - Oil pressure drop](#7---oil-pressure-drop-variation)
+  - [5 - Oil pressure drop](#5---oil-pressure-drop-variation)
   - [Sensitivity summary](#sensitivity-summary)
 - [Tools](#tools)
 - [Skills](#skills)
@@ -243,7 +243,7 @@ Change from the beginning to the end of each variation range:
 | 2 | Oil flow (162.2 to 243.3 kg/s) | +4.4% | −1.7 points | +0.2 points |
 | 3 | Gas inlet T (520 to 620 °C) | +45.5% | −3.0 points | +3.9 points |
 | 4 | T0 (5 to 45 °C) | +14.3% | −10.8 points | +5.7 points |
-| 7 | Oil ΔP (35 to 135 kPa) | +9.7% | −3.6 points | +0.2 points |
+| 5 | Oil ΔP (35 to 135 kPa) | +9.7% | −3.6 points | +0.2 points |
 
 ## Tools
 
