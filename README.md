@@ -23,7 +23,7 @@
   - [2 - Oil flow rate](#2---oil-flow-rate-variation)
   - [3 - Gas inlet temperature](#3---gas-inlet-temperature-variation)
   - [4 - Reference temperature T0](#4---reference-temperature-t0-variation)
-  - [7 - Oil pressure drop](#7---oil-pressure-drop-variation)
+  - [5 - Oil pressure drop](#7---oil-pressure-drop-variation)
   - [Sensitivity summary](#sensitivity-summary)
 - [Tools](#tools)
 - [Skills](#skills)
@@ -211,7 +211,7 @@ The reference temperature was varied from 5 to 45 °C around 25 °C. Only the re
 
 The reported exergy efficiency should therefore always be quoted together with the reference temperature used (25 °C here).
 
-### 7 - Oil pressure drop variation
+### 5 - Oil pressure drop variation
 
 The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil flow follows from the power law with n = 2, and the heat transfer chain was recalculated at each point.
 
