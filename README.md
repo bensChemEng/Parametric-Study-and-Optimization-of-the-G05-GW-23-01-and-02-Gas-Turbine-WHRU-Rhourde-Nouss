@@ -107,7 +107,7 @@ The exponent n = 2 corresponds to fully turbulent flow. The pressure-drop term o
 | 2 | Heating oil flow rate | 162.2 to 243.3 kg/s (−20% to +20%) | 202.78 kg/s | 21 | about 4.06 kg/s |
 | 3 | Exhaust gas inlet temperature | 520 to 620 °C (−50 K to +50 K) | 570 °C | 21 | 5 K |
 | 4 | Reference temperature T0 | 5 to 45 °C (278.15 to 318.15 K) | 25 °C | 21 | 2 K |
-| 7 | Oil-side pressure drop ΔP | 35 to 135 kPa (134.1 to 263.4 kg/s) | 80 kPa | 21 | 5 kPa |
+| 5 | Oil-side pressure drop ΔP | 35 to 135 kPa (134.1 to 263.4 kg/s) | 80 kPa | 21 | 5 kPa |
 
 What was recalculated in each study:
 
@@ -218,7 +218,7 @@ The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil 
 <p align="center">
   <img src="images/5_oil_pressure_drop_variation.png.png" alt="7 - Oil pressure drop variation" width="500">
   <br>
-  <em>Figure 7: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
+  <em>Figure 5: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
 </p>
 
 | Point | ΔP (kPa) | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
