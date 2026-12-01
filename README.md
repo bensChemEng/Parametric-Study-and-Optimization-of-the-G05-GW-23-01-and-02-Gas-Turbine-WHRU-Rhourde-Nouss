@@ -35,7 +35,7 @@ The waste heat recovery units (WHRU) G05-GW-23-01 and 02 recover heat from the e
 
 This project is an Excel model of the WHRU that evaluates, for the installed exchanger (fixed geometry), how the operating parameters affect:
 
-- the **exergy destruction** rate, Ė_destruc (kW),
+- the **exergy destruction** rate, Ė_destruction (kW),
 - the **exergy efficiency**, η_ex (%),
 - the **thermal efficiency**, η_Th (%).
 
@@ -120,12 +120,12 @@ What was recalculated in each study:
 ### Consistency checks
 
 - η_Th must stay below the thermodynamic ceiling (T_g,in − T_o,in)/(T_g,in − T0) in every case.
-- Ė_destruc = ΔĖx_gas − ΔĖx_oil, and the gas and oil exergy changes were checked for the expected scaling with duty and temperatures.
+- Ė_destruction = ΔĖx_gas − ΔĖx_oil, and the gas and oil exergy changes were checked for the expected scaling with duty and temperatures.
 - Trends were compared with closed-form expectations: η_Th ∝ 1/(T_g,in − T0) at fixed Q, and Ė_destruc linear in T0 with a small constant pressure term.
 
 ## Key Results
 
-In every figure the red curve is Ė_destruc (left axis), the blue curve is η_ex and the green curve is η_Th (right axis).
+In every figure the red curve is Ė_destruction (left axis), the blue curve is η_ex and the green curve is η_Th (right axis).
 
 ### 1 - Gas flow rate variation
 
@@ -134,10 +134,10 @@ The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 <p align="center">
   <img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="500">
   <br>
-  <em>Figure 1: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Exhaust Gas Flow Rate Variation.</em>
+  <em>Figure 1: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Flow Rate Variation.</em>
 </p>
 
-| Point | Gas flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
+| Point | Gas flow (kg/s) | Ė_destruction (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
 | Beginning (−20%) | 22.6 | 2147.2 | 59.00 | 77.67 |
 | Base case | 28.25 | 2630.6 | 59.67 | 77.18 |
@@ -154,10 +154,10 @@ The heating oil flow was varied by −20% to +20% around 202.78 kg/s, with the o
 <p align="center">
   <img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="500">
   <br>
-  <em>Figure 2: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Heating Oil Flow Rate Variation.</em>
+  <em>Figure 2: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Heating Oil Flow Rate Variation.</em>
 </p>
 
-| Point | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
+| Point | Oil flow (kg/s) | Ė_destruction (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
 | Beginning (−20%) | 162.2 | 2563.4 | 60.67 | 77.06 |
 | Base case | 202.78 | 2630.6 | 59.67 | 77.18 |
@@ -176,10 +176,10 @@ The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 <p align="center">
   <img src="images/3_gas_inlet_temperature_variation.png.png" alt="3 - Gas inlet temperature variation" width="500">
   <br>
-  <em>Figure 3: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Exhaust Gas Inlet Temperature Variation.</em>
+  <em>Figure 3: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Inlet Temperature Variation.</em>
 </p>
 
-| Point | Gas inlet T | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
+| Point | Gas inlet T | Ė_destruction (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
 | Beginning (−50 K) | 520 °C (793 K) | 2173.3 | 60.92 | 75.09 |
 | Base case | 570 °C (843 K) | 2655.3 | 59.30 | 77.20 |
@@ -196,10 +196,10 @@ The reference temperature was varied from 5 to 45 °C around 25 °C. Only the re
 <p align="center">
   <img src="images/4_reference_temperature_T0_variation.png.png" alt="4 - Reference temperature T0 variation" width="500">
   <br>
-  <em>Figure 4: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Reference Temperature T<sub>0</sub> Variation.</em>
+  <em>Figure 4: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Reference Temperature T<sub>0</sub> Variation.</em>
 </p>
 
-| Point | T0 | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
+| Point | T0 | Ė_destruction (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|
 | Beginning | 5 °C (278.15 K) | 2478.5 | 64.34 | 74.45 |
 | Base case | 25 °C (298.15 K) | 2655.3 | 59.30 | 77.18 |
@@ -218,10 +218,10 @@ The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil 
 <p align="center">
   <img src="images/5_oil_pressure_drop_variation.png.png" alt="7 - Oil pressure drop variation" width="500">
   <br>
-  <em>Figure 5: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruc</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
+  <em>Figure 5: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
 </p>
 
-| Point | ΔP (kPa) | Oil flow (kg/s) | Ė_destruc (kW) | η_ex (%) | η_Th (%) |
+| Point | ΔP (kPa) | Oil flow (kg/s) | Ė_destruction (kW) | η_ex (%) | η_Th (%) |
 |---|---|---|---|---|---|
 | Beginning | 35 | 134.1 | 2480.6 | 61.93 | 77.02 |
 | Base case | 80 | 202.78 | 2630.6 | 59.67 | 77.18 |
@@ -237,7 +237,7 @@ A higher ΔP therefore brings almost no thermal benefit and costs exergy efficie
 
 Change from the beginning to the end of each variation range:
 
-| # | Parameter (range) | Δ Ė_destruc | Δ η_ex | Δ η_Th |
+| # | Parameter (range) | Δ Ė_destruction | Δ η_ex | Δ η_Th |
 |---|---|---|---|---|
 | 1 | Gas flow (22.6 to 33.9 kg/s) | +44.1% | +1.3 points | −1.0 point |
 | 2 | Oil flow (162.2 to 243.3 kg/s) | +4.4% | −1.7 points | +0.2 points |
@@ -248,7 +248,7 @@ Change from the beginning to the end of each variation range:
 ## Tools
 
 - **Microsoft Excel**: heat transfer and exergy model, parametric tables and calculations.
-- **Veusz**: scientific plots of Ė_destruc, η_ex and η_Th for each parametric study.
+- **Veusz**: scientific plots of Ė_destruction, η_ex and η_Th for each parametric study.
 
 ## Skills
 
