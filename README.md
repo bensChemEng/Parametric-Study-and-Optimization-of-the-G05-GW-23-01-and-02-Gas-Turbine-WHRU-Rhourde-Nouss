@@ -118,16 +118,7 @@ For a given oil inlet temperature this efficiency cannot exceed $(T_{g,in} - T_{
 
 $$\Delta\dot{E}x_{oil,net} = \dot m_o\,c_{p,o}\left[(T_{o,out}-T_{o,in}) - T_0\ln\frac{T_{o,out}}{T_{o,in}}\right] - \frac{\dot m_o\,\Delta P}{\rho_{oil}}$$
 
-$$
-\Delta\dot{E}_{x,\mathrm{gas}} =
-\dot{m}_g \left\{
-c_{p,g}\left[
-\left(T_{g,\mathrm{in}} - T_{g,\mathrm{out}}\right)
-- T_0 \ln\frac{T_{g,\mathrm{in}}}{T_{g,\mathrm{out}}}
-\right]
-+ R_{\mathrm{mix}}\, T_0 \ln\frac{P_{g,\mathrm{in}}}{P_0}
-\right\}
-$$
+$$ \Delta\dot{E}_{x,\mathrm{gas}} = \dot{m}_g \left\{c_{p,g}\left[\left(T_{g,\mathrm{in}} - T_{g,\mathrm{out}}\right) - T_0 \ln\frac{T_{g,\mathrm{in}}}{T_{g,\mathrm{out}}}\right] + R_{\mathrm{mix}}\, T_0 \ln\frac{P_{g,\mathrm{in}}}{P_0}\right\}$$
 
 $$\dot E_{destruc} = \Delta\dot{E}x_{gas} - \Delta\dot{E}x_{oil,net},\qquad \eta_{ex} = \frac{\Delta\dot{E}x_{oil,net}}{\Delta\dot{E}x_{gas}}$$
 
