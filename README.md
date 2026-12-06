@@ -25,7 +25,7 @@
   - [4 - Reference temperature T0](#4---reference-temperature-t0-variation)
   - [5 - Oil pressure drop](#5---oil-pressure-drop-variation)
   - [Sensitivity summary](#sensitivity-summary)
-- [Optimization](#optimization-level-1-one-parameter-at-a-time)
+- [Optimization](#optimization-levels-1-and-2)
   - [Formulation](#formulation)
   - [Duty-retention factor](#duty-retention-factor)
   - [Results: oil flow rate](#1---oil-flow-rate)
@@ -38,6 +38,8 @@
     - [Comparison of the three parameters](#comparison-of-the-three-parameters)
     - [Effect of the oil outlet temperature limit](#effect-of-the-oil-outlet-temperature-limit)
     - [Conclusions of the sweep](#conclusions-of-the-sweep)
+  - [Level 2: the three parameters together](#level-2-the-three-parameters-together)
+  - [Optimization conclusions](#optimization-conclusions)
   - [Conclusions](#optimization-conclusions)
 - [Tools](#tools)
 - [Skills](#skills)
@@ -54,7 +56,7 @@ This project is an Excel model of the WHRU that evaluates, for the installed exc
 - the **overall exergy efficiency**, ψ (%), which also charges the exergy lost with the stack gas,
 - the **thermal efficiency**, η_Th (%).
 
-Five one-at-a-time parametric studies were run around a common base case: exhaust gas flow rate, heating oil flow rate, exhaust gas inlet temperature, reference (ambient) temperature T0, and oil-side pressure drop ΔP. For every case the heat transfer problem was solved with the ε-NTU method, and the exergy balance and efficiencies were evaluated from the resulting temperatures and pressures. The same model was then used for a constrained optimization of the three operating parameters that the plant can act on (oil flow rate, gas flow rate and gas inlet temperature), one at a time, with the exchanger geometry fixed.
+Five one-at-a-time parametric studies were run around a common base case: exhaust gas flow rate, heating oil flow rate, exhaust gas inlet temperature, reference (ambient) temperature T0, and oil-side pressure drop ΔP. For every case the heat transfer problem was solved with the ε-NTU method, and the exergy balance and efficiencies were evaluated from the resulting temperatures and pressures. The same model was then used for a constrained optimization of the three operating parameters that the plant can act on (oil flow rate, gas flow rate and gas inlet temperature), first one at a time and then together, with the exchanger geometry fixed.
 
 **Base case results** (T0 = 25 °C)
 
@@ -78,6 +80,7 @@ Five one-at-a-time parametric studies were run around a common base case: exhaus
 - Lower oil flow (lower ΔP) improves η_ex and ψ, at the cost of a lower duty and a higher oil outlet temperature.
 - Optimization (Level 1): with the duty allowed to drop by at most 2%, only the oil flow rate gives a meaningful gain (η_ex 56.90 → 58.05 %, ψ 49.96 → 50.30 %, Ė_destruction −111 kW), obtained by cutting the oil flow from 202.8 to 146.7 kg/s. In every case the duty constraint is the binding one, so the result is a trade-off between duty and exergy efficiency, not a free improvement.
 - Duty-retention sweep: letting the duty fall by 0.5% to 5% (φ = 0.995 to 0.95) shows that the oil-flow gain grows with diminishing returns and saturates at +0.37 points of ψ when the oil outlet reaches 177 °C, whereas the gains from the gas flow and the gas inlet temperature grow linearly (about +0.05 points of ψ per 1% of duty given up) and stay below that value up to 5%.
+- Optimization (Level 2): optimizing the oil flow, the gas flow and the gas inlet temperature together at φ = 0.98 (oil outlet limit 177 °C) raises ψ by +0.50 points, against +0.34 for the oil flow alone. Maximizing η_ex or minimizing Ė_destruction gives another solution (more gas flow, gas inlet temperature at its lower bound) that lowers ψ below the base case, so ψ is the reliable objective.
 
 ## Methods
 
@@ -180,7 +183,7 @@ In every figure the red curve is Ė_destruction (left axis), the blue curve is �
 The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
 <p align="center">
-  <img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="900">
+  <img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="500">
   <br>
   <em>Figure 1: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Flow Rate Variation.</em>
 </p>
@@ -201,7 +204,7 @@ The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 The heating oil flow was varied by −20% to +20% around 202.78 kg/s, with the oil-side film resistance recalculated at each flow.
 
 <p align="center">
-  <img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="900">
+  <img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="500">
   <br>
   <em>Figure 2: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Heating Oil Flow Rate Variation.</em>
 </p>
@@ -224,7 +227,7 @@ Lowering the oil flow improves the exergy efficiency, but it raises the oil outl
 The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 
 <p align="center">
-  <img src="images/3_gas_inlet_temperature_variation.png.png" alt="3 - Gas inlet temperature variation" width="900">
+  <img src="images/3_gas_inlet_temperature_variation.png.png" alt="3 - Gas inlet temperature variation" width="500">
   <br>
   <em>Figure 3: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Inlet Temperature Variation.</em>
 </p>
@@ -244,7 +247,7 @@ The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 The reference temperature was varied from 5 to 45 °C around 25 °C. Only the reference state changes; the heat transfer calculation is the same in every case.
 
 <p align="center">
-  <img src="images/4_reference_temperature_T0_variation.png.png" alt="4 - Reference temperature T0 variation" width="900">
+  <img src="images/4_reference_temperature_T0_variation.png.png" alt="4 - Reference temperature T0 variation" width="500">
   <br>
   <em>Figure 4: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Reference Temperature T<sub>0</sub> Variation.</em>
 </p>
@@ -266,7 +269,7 @@ The reported exergy efficiency should therefore always be quoted together with t
 The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil flow follows from the power law with n = 2, and the heat transfer chain was recalculated at each point.
 
 <p align="center">
-  <img src="images/5_oil_pressure_drop_variation.png.png" alt="5 - Oil pressure drop variation" width="900">
+  <img src="images/5_oil_pressure_drop_variation.png.png" alt="5 - Oil pressure drop variation" width="500">
   <br>
   <em>Figure 5: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
 </p>
@@ -295,11 +298,11 @@ Change from the beginning to the end of each variation range:
 | 4 | T0 (5 to 45 °C) | 0% | +14.3% | −10.97 points | −6.92 points | +5.31 points |
 | 5 | Oil ΔP (35 to 135 kPa) | +4.0% | +8.6% | −2.47 points | −0.90 points | +2.81 points |
 
-## Optimization (Level 1: one parameter at a time)
+## Optimization (Levels 1 and 2)
 
 ### Formulation
 
-The installed geometry is fixed, so the decision variables are operating parameters only. In Level 1 each of the three parameters that the plant can act on is optimized alone, with the other inputs at the base-case value and T0 = 25 °C. The model is solved with the Excel Solver (GRG Nonlinear method) and each parameter is optimized for three objectives, one at a time:
+The installed geometry is fixed, so the decision variables are operating parameters only. In Level 1 each of the three parameters that the plant can act on is optimized alone, with the other inputs at the base-case value and T0 = 25 °C. Level 2 optimizes the three parameters together. The model is solved with the Excel Solver (GRG Nonlinear method) and each parameter is optimized for three objectives, one at a time:
 
 1. maximize the exergy efficiency η_ex,
 2. minimize the exergy destruction Ė_destruction,
@@ -454,7 +457,7 @@ Each of the three parameters was re-optimized for φ = 1.00, 0.995, 0.99, 0.985,
 | 0.950 | 141.66 | 39.0 | 12156 | 184.94 | 177.00 | 58.17 | 2701.7 | 50.33 | T_o,out = 177 °C |
 
 <p align="center">
-  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="900">
+  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="500">
   <br>
   <em>Figure 6: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Oil Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -475,7 +478,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 26.62 | 11814 | 172.80 | 165.44 | 56.90 | 2673.8 | 50.22 | Duty |
 
 <p align="center">
-  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="900">
+  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="500">
   <br>
   <em>Figure 7: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -496,7 +499,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 548.55 | 11814 | 174.30 | 165.44 | 57.51 | 2607.9 | 50.21 | Duty |
 
 <p align="center">
-  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="900">
+  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="500">
   <br>
   <em>Figure 8: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Inlet Temperature Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -536,6 +539,61 @@ With a 177 °C limit the duty becomes the active constraint down to φ = 0.977 a
 - **The oil outlet limit matters as much as φ** (see the previous table): 177 °C allows +0.37 points of ψ and 170 °C only +0.16 points.
 - **The reboiler side is not modeled.** If the reboiler demand is fixed, every kW of duty given up here must be supplied by the downstream fired heater, so the results are a trade-off to be judged with the reboiler duty and the fuel cost, not a recommendation to reduce the recovered heat.
 
+### Level 2: the three parameters together
+
+In Level 2 the oil flow rate, the gas flow rate and the gas inlet temperature are the decision variables at the same time. The bounds are those of the Level 1 table, the constraints are the same (duty Q ≥ φ · Q_base with φ = 0.98, oil outlet temperature ≤ 177 °C) and so are the three objectives. The run with a 170 °C oil outlet limit is given at the end of this section as a sensitivity.
+
+**Results (φ = 0.98, oil outlet limit 177 °C)**
+
+| Quantity | Base case | Max η_ex and min Ė_destruction (same optimum) | Max ψ |
+|---|---|---|---|
+| Oil flow rate ṁ_oil (kg/s) | 202.78 | 142.04 | 142.04 |
+| Oil pressure drop (kPa) | 80.0 | 39.3 | 39.3 |
+| Gas flow rate ṁ_gas (kg/s) | 28.25 | 33.05 | 24.90 |
+| Gas inlet temperature T_g,in (°C) | 570 | 520.0 | 619.0 |
+| η_ex (%) | 56.90 | 59.49 | 56.92 |
+| Ė_destruction (kW) | 2825.3 | 2565.1 | 2851.0 |
+| ψ (%) | 49.96 | 49.72 | 50.46 |
+| Duty Q (kW) | 12436 | 12188 | 12188 |
+| Gas outlet temperature (°C) | 176.05 | 190.01 | 180.88 |
+| Oil outlet temperature (°C) | 166.73 | 177.00 | 177.00 |
+| Pumping power (kW) | 20.5 | 7.1 | 7.1 |
+| Exergy lost with the stack gas (kW) | 911 | 1244 | 848 |
+| Active limits | – | duty, oil outlet 177 °C, T_g,in lower bound | duty, oil outlet 177 °C |
+
+**How the solution is built.** The duty constraint and the oil outlet limit are active together and both fix the oil flow: ṁ_oil = φ · Q_base / (c_p,oil · (T_o,out,max − T_o,in)) = 142.04 kg/s. In Level 1, where only the oil flow was free, the duty limit stopped the reduction at 146.69 kg/s, with the oil leaving at 175.86 °C. Here the gas flow and the gas inlet temperature hold the duty at φ · Q_base, so the oil flow can fall further, until the oil outlet reaches 177 °C (pumping power 7.1 kW against 7.8 kW in Level 1). Once ṁ_oil is fixed, the gas flow and the gas inlet temperature are tied by the duty requirement Q = φ · Q_base, so the optimizer only chooses a point on a one-dimensional trade-off curve between the two:
+
+| ṁ_gas (kg/s) | T_g,in (°C) | η_ex (%) | Ė_destruction (kW) | ψ (%) | Exergy lost with stack gas (kW) |
+|---|---|---|---|---|---|
+| 24.90 | 619.0 | 56.92 | 2851.0 | 50.46 | 848 |
+| 26.00 | 601.8 | 57.35 | 2801.7 | 50.44 | 900 |
+| 27.50 | 580.7 | 57.88 | 2740.8 | 50.37 | 971 |
+| 29.00 | 561.9 | 58.37 | 2686.2 | 50.25 | 1043 |
+| 31.00 | 539.8 | 58.96 | 2622.0 | 50.02 | 1142 |
+| 33.05 | 520.0 | 59.49 | 2565.1 | 49.72 | 1244 |
+
+Along this curve η_ex rises and Ė_destruction falls as the gas flow increases and the gas inlet temperature drops, until T_g,in reaches its lower bound of 520 °C. ψ goes through a flat maximum at 24.9 kg/s and 619 °C and then decreases, because the larger and colder gas flow still leaves the unit with more exergy (1244 kW lost with the stack gas at the η_ex optimum, 848 kW at the ψ optimum, 911 kW in the base case). The ψ maximum lies only about 1 K below the 620 °C upper bound of the gas inlet temperature, and ψ at that bound is the same to within 0.001 point. Near the maximum ψ is very flat: an increase of 1 kg/s in the gas flow lowers ψ by only 0.013 point, so the exact gas flow and gas inlet temperature of the ψ optimum are poorly defined, whereas the oil flow is not.
+
+**Effect of the oil outlet temperature limit on the Level 2 optimum**
+
+| Oil outlet limit | Objective | ṁ_oil (kg/s) | ṁ_gas (kg/s) | T_g,in (°C) | η_ex (%) | ψ (%) | Ė_destruction (kW) | T_gas,out (°C) | Pumping power (kW) |
+|---|---|---|---|---|---|---|---|---|---|
+| 177 °C | η_ex and Ė_destruction | 142.04 | 33.05 | 520.0 | 59.49 | 49.72 | 2565.1 | 190.01 | 7.1 |
+| 177 °C | ψ | 142.04 | 24.90 | 619.0 | 56.92 | 50.46 | 2851.0 | 180.88 | 7.1 |
+| 170 °C | η_ex and Ė_destruction | 176.32 | 32.31 | 520.0 | 58.78 | 49.89 | 2589.7 | 182.46 | 13.5 |
+| 170 °C | ψ | 176.32 | 26.61 | 586.8 | 56.94 | 50.23 | 2793.0 | 177.00 | 13.5 |
+
+With the 170 °C limit the oil flow is fixed at 176.32 kg/s instead of 142.04 kg/s (the same relation with a 170 °C limit), which raises the pumping power from 7.1 to 13.5 kW. The ψ optimum is then at 26.61 kg/s and 586.8 °C, away from the bounds, and the gain in ψ is smaller (+0.27 against +0.50 points).
+
+**Conclusions of Level 2**
+
+- **The objectives no longer agree.** In Level 1 they led to the same optimum. Here η_ex and Ė_destruction pick the corner of the trade-off curve (gas flow +17%, gas inlet temperature at its −50 K bound), while ψ picks the maximum near the other end (gas flow −11.9%, gas inlet temperature +49.0 K).
+- **The η_ex and Ė_destruction optimum is not an improvement.** η_ex rises by 2.59 points and Ė_destruction falls by 260 kW (9.2%), but ψ (49.72%) is below the base case (49.96%) and the exergy lost with the stack gas rises by 333 kW. For the same duty, a colder and larger gas flow gives up less exergy inside the unit, which flatters η_ex and Ė_destruction, but it sends more exergy to the stack.
+- **ψ is the reliable objective.** Its optimum gives +0.50 points of ψ at the 177 °C limit (+0.27 points at 170 °C) and lowers the exergy lost with the stack gas by 63 kW. Its Ė_destruction (2851.0 kW) is 26 kW above the base case, which shows that minimizing Ė_destruction is not equivalent to maximizing ψ.
+- **Optimizing the three parameters together adds little to the oil flow alone.** At the same φ and the same limit, the oil flow alone gives +0.34 points of ψ at 177 °C, so Level 2 adds about +0.16 points. At 170 °C the oil flow alone gives +0.16 points and Level 2 gives +0.27 points, an addition of about +0.11 points.
+- **The solution requires gas conditions that the turbine may not provide.** The gas flow and the gas inlet temperature are set by the turbine operating point and are not independent; whether the optimal combinations can be obtained (part load, bypass or mixing) was not checked.
+- **The result depends on φ and on the oil outlet limit**, like Level 1, and the reboiler side is not modeled.
+
 ### Optimization conclusions
 
 - **The duty constraint decides the optimum, not the objective.** In all three runs the constraint Q ≥ 0.98 Q_base is active, so the three objectives return the same value of each parameter, and the optima have the same duty (12188 kW). The other constraints are not active. The oil outlet temperature is the closest (1.1 K below 177 °C at the oil flow optimum).
@@ -543,9 +601,10 @@ With a 177 °C limit the duty becomes the active constraint down to φ = 0.977 a
 - **Oil flow is the only parameter with a meaningful gain.** Reducing it from 202.78 to 146.69 kg/s (ΔP from 80 to 41.9 kPa) increases η_ex by 1.15 points and ψ by 0.34 points, and lowers Ė_destruction by 111 kW (3.9%). The price is 249 kW less recovered duty and a 9.1 K hotter oil outlet.
 - **ψ gives a more conservative reading than η_ex.** The η_ex gain (1.15 points) is about 3.3 times the ψ gain (0.34 points), because the gas leaves 7.9 K hotter and the exergy lost with the stack gas rises from 911 to 996 kW. η_ex does not see that loss.
 - **Gas flow and gas inlet temperature give no actionable gain.** They give ψ about +0.1 point each, and η_ex is unchanged for the gas flow. They are set by the turbine operating point, so changing them means part-load operation or a gas bypass, and a bypass moves exergy outside the unit boundary where ψ is evaluated.
+- **Level 2 confirms that ψ is the reliable objective.** Optimized together, the three parameters add only about +0.16 points of ψ to the oil flow alone (at the 177 °C limit), and the η_ex and Ė_destruction optimum lowers ψ below the base case.
 - **The reboiler side is not modeled.** The oil inlet temperature is kept at 141 °C and no reboiler duty was available. A lower oil flow is acceptable only if the reboiler circuit can operate with the reduced circulation, and the 249 kW of duty given up by the WHRU must then be supplied by the downstream fired heater. The pumping power saved (12.8 kW) is much smaller than that.
 
-The duty-retention sweep above shows how these conclusions depend on φ. Level 2 (the three parameters optimized together) and the scenario runs over T0 will be added later.
+The duty-retention sweep and Level 2 above show how these conclusions depend on φ and on the oil outlet limit. The scenario runs over T0 will be added later.
 
 ## Tools
 
@@ -569,10 +628,10 @@ The duty-retention sweep above shows how these conclusions depend on φ. Level 2
 - Inputs are sanitized; no confidential plant or vendor data is included.
 - This repository is only a preview of some results from the model developed in Excel (no workbook is attached).
 - Numbering of the studies follows the full list of parametric studies of the model; further studies are not part of this preview.
-- The installed geometry is fixed, so only operating parameters are considered. Level 2 of the optimization is not included yet.
+- The installed geometry is fixed, so only operating parameters are considered.
 - In the T0 study, T0 is treated as a reference-state change only; the gas inlet temperature and flow are kept fixed.
 - Gas and oil properties are constant in all studies. The oil flow in the ΔP study follows the power law with n = 2, the gas-side film resistance scales with ṁ_g^−0.65 and the oil-side film coefficient with ṁ_o^0.8; these exponents are model assumptions.
 - The duty-retention factor φ is a modeling choice made because no reboiler duty data is available; the optima depend directly on it. The reference case uses φ = 0.98 and the sweep covers φ = 1.00 to 0.95 (see the [definition](#duty-retention-factor)).
-- The oil outlet temperature limit (177 °C) also conditions the optimum of the oil flow; see the sweep for the effect of a 170 °C limit.
+- The oil outlet temperature limit (177 °C) also conditions the optimum, in Level 1 and in Level 2; the sweep and the Level 2 section give the effect of a 170 °C limit.
 - Exergy efficiencies depend on the reference temperature and are quoted at T0 = 25 °C unless stated otherwise.
 - All values are model results and not plant measurements.
