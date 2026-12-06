@@ -608,30 +608,27 @@ The duty-retention sweep and Level 2 above show how these conclusions depend on 
 
 ## Tools
 
-- **Microsoft Excel**: heat transfer and exergy model, parametric tables and calculations.
-- **Excel Solver (GRG Nonlinear)**: constrained optimization with the sensitivity report.
-- **Veusz**: scientific plots of Ė_destruction, η_ex and η_Th for each parametric study, and of the optimization objectives against the duty-retention factor.
+- **Microsoft Excel**: used for heat transfer and exergy model establishment, parametric tables and calculations.
+- **Excel Solver (GRG Nonlinear)**: used for performing constrained optimization with the sensitivity report.
+- **Veusz**: used for scientific plots of Ė_destruction, η_ex and η_Th for each parametric study, and of the optimization objectives against the duty-retention factor.
 
 ## Skills
 
-- Heat exchanger modeling (ε-NTU and LMTD methods, series and parallel thermal resistances on a finned-surface basis, film coefficient scaling with flow)
-- Exergy and second-law analysis of heat recovery equipment
-- Constrained nonlinear optimization (Excel Solver, GRG Nonlinear) and interpretation of its sensitivity report
+- Heat exchanger modeling (ε-NTU and LMTD methods, series and parallel thermal resistances on a finned-surface basis, film coefficient scaling with flow).
+- Exergy and second-law analysis of heat recovery equipment.
+- Constrained nonlinear optimization (Excel Solver, GRG Nonlinear).
 - Parametric and sensitivity studies with consistent base cases
 - Thermodynamic property handling for flue gas (NIST Shomate) and heating oil
-- Excel modeling and verification of results against closed-form expectations
-- Scientific data visualization with Veusz
-- Technical documentation of engineering results
+- Excel modeling and verification of results.
+- Scientific data visualization with Veusz.
+- Technical documentation of engineering results.
 
 ## Notes
 
 - Inputs are sanitized; no confidential plant or vendor data is included.
 - This repository is only a preview of some results from the model developed in Excel (no workbook is attached).
-- Numbering of the studies follows the full list of parametric studies of the model; further studies are not part of this preview.
 - The installed geometry is fixed, so only operating parameters are considered.
-- In the T0 study, T0 is treated as a reference-state change only; the gas inlet temperature and flow are kept fixed.
-- Gas and oil properties are constant in all studies. The oil flow in the ΔP study follows the power law with n = 2, the gas-side film resistance scales with ṁ_g^−0.65 and the oil-side film coefficient with ṁ_o^0.8; these exponents are model assumptions.
-- The duty-retention factor φ is a modeling choice made because no reboiler duty data is available; the optima depend directly on it. The reference case uses φ = 0.98 and the sweep covers φ = 1.00 to 0.95 (see the [definition](#duty-retention-factor)).
-- The oil outlet temperature limit (177 °C) also conditions the optimum, in Level 1 and in Level 2; the sweep and the Level 2 section give the effect of a 170 °C limit.
-- Exergy efficiencies depend on the reference temperature and are quoted at T0 = 25 °C unless stated otherwise.
+- Gas and oil properties are constant in all studies.
+- The duty-retention factor φ is a modeling choice used in the constrained optimization part made because no reboiler duty data is available and the optima depend directly on it.
+- The oil outlet temperature limit (177 °C) also conditions the optimum, in Level 1 and in Level 2.
 - All values are model results and not plant measurements.
