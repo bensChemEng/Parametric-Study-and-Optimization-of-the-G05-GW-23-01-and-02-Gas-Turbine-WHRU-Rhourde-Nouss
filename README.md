@@ -98,7 +98,7 @@ All studies vary a single parameter and keep every other input at the base-case 
 | Reference (ambient) temperature T0 | 25 °C (298.15 K) |
 | Reference pressure P0 | 101.325 kPa |
 
-**Fluid properties.** The exhaust gas is a turbine-exhaust mixture (mainly N2, O2, CO2, H2O and unburned Hydrocarbons traces) with its specific heat obtained from the NIST Shomate equations for each component, mass-averaged: c_p,gas = 1.1175 kJ/(kg·K), R_mix = 0.2932 kJ/(kg·K). The heating oil has has its own heat capacity c_p,oil in kJ/(kg·K) and ρ_oil in kg/m³ retrieved from Therminol® 55 properties tables. Properties are constant in all studies.
+**Fluid properties.** The exhaust gas is a turbine-exhaust mixture (mainly N2, O2, CO2, H2O and unburned Hydrocarbons traces) with its specific heat obtained from the NIST Shomate equations for each component, mass-averaged: c_p,gas = 1.1175 kJ/(kg·K), R_mix = 0.2932 kJ/(kg·K). The heating oil has has its own parameters retrieved from Therminol® 55 properties tables and interpolated to meet the oil properties at the operating conditions of the unit. (Properties are constant in all studies).
 
 ### Heat transfer model (ε-NTU)
 
@@ -176,7 +176,7 @@ What was recalculated in each study:
 
 ## Key Results
 
-In every figure the left curve in red shows the exergy destruction Ė_Destruction profile against the changed operating parameter. Also, the cure on the right shows the Exergy efficiency η_ex (Red) and the Thermal Efficiency η_Th (Blue) profile against the changed operating parameter. The tables also give the duty Q and the overall exergy efficiency ψ.
+In every figure the left curve in red shows the exergy destruction Ė_Destruction profile against the changed operating parameter. Also, the curve on the right shows the Exergy efficiency η_ex (Red) and the Thermal Efficiency η_Th (Blue) profile against the changed operating parameter. The tables also give the duty Q and the overall exergy efficiency ψ.
 
 ### 1 - Gas flow rate variation
 
