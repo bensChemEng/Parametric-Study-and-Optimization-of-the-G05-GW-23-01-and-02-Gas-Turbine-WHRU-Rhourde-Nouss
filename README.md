@@ -47,11 +47,11 @@
 
 ## Overview
 
-The waste heat recovery units (WHRU) G05-GW-23-01 and 02 recover heat from the exhaust of the gas turbines that drive the booster gas compressors at the Rhourde-Nouss central processing facility. In each WHRU the hot flue gas heats the heating-oil loop that supplies the regenerator column reboilers of the acid gas removal unit (AGRU).
+The waste heat recovery units (WHRU) G05-GW-23-01 and 02 recover heat from the exhaust of the gas turbines that drive the booster gas compressors at the Rhourde-Nouss natural gas central processing facility. In each WHRU the hot flue gas heats the heating-oil loop that supplies the regenerator column reboilers of the acid gas removal unit (AGRU).
 
 This project is an Excel model of the WHRU that evaluates, for the installed exchanger (fixed geometry), how the operating parameters affect:
 
-- the **exergy destruction** rate, Ė_destruction (kW),
+- the **exergy destruction** rate, Ė_Destruction (kW),
 - the **exergy efficiency**, η_ex (%),
 - the **overall exergy efficiency**, ψ (%), which also charges the exergy lost with the stack gas,
 - the **thermal efficiency**, η_Th (%).
@@ -98,7 +98,7 @@ All studies vary a single parameter and keep every other input at the base-case 
 | Reference (ambient) temperature T0 | 25 °C (298.15 K) |
 | Reference pressure P0 | 101.325 kPa |
 
-**Fluid properties.** The exhaust gas is a turbine-exhaust mixture (mainly N2, O2, CO2, H2O and Ar) with its specific heat obtained from the NIST Shomate equations for each component, mass-averaged: c_p,gas = 1.1175 kJ/(kg·K), R_mix = 0.2932 kJ/(kg·K). The heating oil has c_p,oil = 2.3835 kJ/(kg·K) and ρ_oil = 790 kg/m³. Properties are constant in all studies.
+**Fluid properties.** The exhaust gas is a turbine-exhaust mixture (mainly N2, O2, CO2, H2O and unburned Hydrocarbons traces) with its specific heat obtained from the NIST Shomate equations for each component, mass-averaged: c_p,gas = 1.1175 kJ/(kg·K), R_mix = 0.2932 kJ/(kg·K). The heating oil has has its own heat capacity c_p,oil in kJ/(kg·K) and ρ_oil in kg/m³ retrieved from Therminol® 55 properties tables. Properties are constant in all studies.
 
 ### Heat transfer model (ε-NTU)
 
@@ -132,7 +132,7 @@ $$\Delta\dot{E}x_{oil,net} = \dot m_o \cdot c_{p,o}\left[(T_{o,out}-T_{o,in}) - 
 
 $$\Delta\dot{E}x_{gas} = \dot m_g\left\lbrace c_{p,g}\left[(T_{g,in}-T_{g,out}) - T_0\ln\frac{T_{g,in}}{T_{g,out}}\right] + R_{mix} \cdot T_0\ln\frac{P_{g,in}}{P_0}\right\rbrace $$
 
-$$\dot E_{destruc} = \Delta\dot{E}x_{gas} - \Delta\dot{E}x_{oil,net},\qquad \eta_{ex} = \frac{\Delta\dot{E}x_{oil,net}}{\Delta\dot{E}x_{gas}}$$
+$$\dot E_{Destruc} = \Delta\dot{E}x_{gas} - \Delta\dot{E}x_{oil,net},\qquad \eta_{ex} = \frac{\Delta\dot{E}x_{oil,net}}{\Delta\dot{E}x_{gas}}$$
 
 The gas inlet pressure is P0 plus a gas-side pressure drop that scales with ṁ_g² and with the absolute gas temperature; the gas leaves at P0.
 
@@ -176,7 +176,7 @@ What was recalculated in each study:
 
 ## Key Results
 
-In every figure the red curve is Ė_destruction (left axis), the blue curve is η_ex and the green curve is η_Th (right axis). The tables also give the duty Q and the overall exergy efficiency ψ.
+In every figure the left curve in red shows the exergy destruction Ė_Destruction profile against the changed operating parameter. Also, the cure on the right shows the Exergy efficiency η_ex (Red) and the Thermal Efficiency η_Th (Blue) profile against the changed operating parameter. The tables also give the duty Q and the overall exergy efficiency ψ.
 
 ### 1 - Gas flow rate variation
 
