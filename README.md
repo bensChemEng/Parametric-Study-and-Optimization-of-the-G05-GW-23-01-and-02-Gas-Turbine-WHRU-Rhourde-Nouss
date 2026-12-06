@@ -183,7 +183,7 @@ In every figure the red curve is Ė_destruction (left axis), the blue curve is �
 The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 
 <p align="center">
-  <img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="500">
+  <img src="images/1_gas_flow_variation.png.png" alt="1 - Gas flow rate variation" width="900">
   <br>
   <em>Figure 1: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Flow Rate Variation.</em>
 </p>
@@ -204,7 +204,7 @@ The exhaust gas flow was varied by −20% to +20% around 28.25 kg/s.
 The heating oil flow was varied by −20% to +20% around 202.78 kg/s, with the oil-side film resistance recalculated at each flow.
 
 <p align="center">
-  <img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="500">
+  <img src="images/2_oil_flow_variation.png.png" alt="2 - Oil flow rate variation" width="900">
   <br>
   <em>Figure 2: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Heating Oil Flow Rate Variation.</em>
 </p>
@@ -227,7 +227,7 @@ Lowering the oil flow improves the exergy efficiency, but it raises the oil outl
 The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 
 <p align="center">
-  <img src="images/3_gas_inlet_temperature_variation.png.png" alt="3 - Gas inlet temperature variation" width="500">
+  <img src="images/3_gas_inlet_temperature_variation.png.png" alt="3 - Gas inlet temperature variation" width="900">
   <br>
   <em>Figure 3: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Exhaust Gas Inlet Temperature Variation.</em>
 </p>
@@ -247,7 +247,7 @@ The exhaust gas inlet temperature was varied by −50 K to +50 K around 570 °C.
 The reference temperature was varied from 5 to 45 °C around 25 °C. Only the reference state changes; the heat transfer calculation is the same in every case.
 
 <p align="center">
-  <img src="images/4_reference_temperature_T0_variation.png.png" alt="4 - Reference temperature T0 variation" width="500">
+  <img src="images/4_reference_temperature_T0_variation.png.png" alt="4 - Reference temperature T0 variation" width="900">
   <br>
   <em>Figure 4: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Reference Temperature T<sub>0</sub> Variation.</em>
 </p>
@@ -269,7 +269,7 @@ The reported exergy efficiency should therefore always be quoted together with t
 The oil-side pressure drop was varied from 35 to 135 kPa. The corresponding oil flow follows from the power law with n = 2, and the heat transfer chain was recalculated at each point.
 
 <p align="center">
-  <img src="images/5_oil_pressure_drop_variation.png.png" alt="5 - Oil pressure drop variation" width="500">
+  <img src="images/5_oil_pressure_drop_variation.png.png" alt="5 - Oil pressure drop variation" width="900">
   <br>
   <em>Figure 5: Exergy Efficiency (η<sub>ex</sub>), Thermal Efficiency (η<sub>Th</sub>) and Exergy Destruction (Ė<sub>destruction</sub>) vs. Oil Pressure Drop (ΔP) Variation.</em>
 </p>
@@ -457,7 +457,7 @@ Each of the three parameters was re-optimized for φ = 1.00, 0.995, 0.99, 0.985,
 | 0.950 | 141.66 | 39.0 | 12156 | 184.94 | 177.00 | 58.17 | 2701.7 | 50.33 | T_o,out = 177 °C |
 
 <p align="center">
-  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="500">
+  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="900">
   <br>
   <em>Figure 6: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Oil Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -478,7 +478,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 26.62 | 11814 | 172.80 | 165.44 | 56.90 | 2673.8 | 50.22 | Duty |
 
 <p align="center">
-  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="500">
+  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="900">
   <br>
   <em>Figure 7: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -499,7 +499,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 548.55 | 11814 | 174.30 | 165.44 | 57.51 | 2607.9 | 50.21 | Duty |
 
 <p align="center">
-  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="500">
+  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="900">
   <br>
   <em>Figure 8: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Inlet Temperature Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
