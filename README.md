@@ -351,6 +351,23 @@ Q_base is the duty at the base-case operating point. φ is not a decision variab
 | 0.970 | 12063 | 373 | 3.0% |
 | 0.950 | 11814 | 622 | 5.0% |
 
+**Link with the fired heater (an inference, not plant data).** The model contains only the WHRU, so φ constrains the WHRU duty and not the reboiler duty D. If the reboilers need a fixed duty D and the downstream fired heater tops up the oil from the WHRU outlet to the required supply temperature, the fired heater supplies D − Q, and lowering φ shifts exactly (1 − φ)·Q_base of duty to it. As an order of magnitude, take the oil leaving the fired heater at 177 °C and returning to the WHRU at 141 °C with the base oil flow: the oil circuit then carries D = ṁ_oil · c_p,oil · (177 − 141) ≈ 17.4 MW, of which the WHRU provides about 71% and the fired heater about 29% (4963 kW).
+
+| φ | WHRU duty φ·Q_base (kW) | WHRU share of D | Fired heater duty D − Q (kW) | Fired heater compared with base |
+|---|---|---|---|---|
+| 1.000 | 12436 | 71.5% | 4963 | 0 |
+| 0.995 | 12374 | 71.1% | 5025 | +62 kW (+1.3%) |
+| 0.990 | 12312 | 70.8% | 5088 | +124 kW (+2.5%) |
+| 0.985 | 12250 | 70.4% | 5150 | +187 kW (+3.8%) |
+| 0.980 | 12188 | 70.0% | 5212 | +249 kW (+5.0%) |
+| 0.975 | 12125 | 69.7% | 5274 | +311 kW (+6.3%) |
+| 0.970 | 12063 | 69.3% | 5336 | +373 kW (+7.5%) |
+| 0.950 | 11814 | 67.9% | 5585 | +622 kW (+12.5%) |
+
+- φ is not the WHRU share of D. At φ = 1 that share is about 71%, not 100%; φ is the fraction of the WHRU's own base duty that is kept.
+- The split holds only if D stays fixed. At the oil flow of the φ = 0.98 optimum (146.7 kg/s), the same D would imply an oil return temperature of about 127 °C instead of 141 °C, which the model does not capture because the oil inlet temperature is fixed.
+- The temperatures 177 °C and 141 °C are the ones used in this model. The actual reboiler duty must replace this estimate before the table is used for decisions.
+
 **How it affects the results.**
 
 - **At φ = 1 nothing is gained.** The base case is the optimum, because Q increases and ψ decreases monotonically with each of the three parameters.
@@ -437,7 +454,7 @@ Each of the three parameters was re-optimized for φ = 1.00, 0.995, 0.99, 0.985,
 | 0.950 | 141.66 | 39.0 | 12156 | 184.94 | 177.00 | 58.17 | 2701.7 | 50.33 | T_o,out = 177 °C |
 
 <p align="center">
-  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="900">
+  <img src="images/6_phi_sweep_oil_flow.png" alt="6 - Duty-retention sweep, oil flow rate" width="500">
   <br>
   <em>Figure 6: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Oil Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -458,7 +475,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 26.62 | 11814 | 172.80 | 165.44 | 56.90 | 2673.8 | 50.22 | Duty |
 
 <p align="center">
-  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="900">
+  <img src="images/7_phi_sweep_gas_flow.png" alt="7 - Duty-retention sweep, gas flow rate" width="500">
   <br>
   <em>Figure 7: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Flow Rate Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
@@ -479,7 +496,7 @@ From φ = 0.975 down, the oil outlet temperature reaches the 177 °C limit at 14
 | 0.950 | 548.55 | 11814 | 174.30 | 165.44 | 57.51 | 2607.9 | 50.21 | Duty |
 
 <p align="center">
-  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="900">
+  <img src="images/8_phi_sweep_gas_inlet_temperature.png" alt="8 - Duty-retention sweep, gas inlet temperature" width="500">
   <br>
   <em>Figure 8: Exergy Efficiency (η<sub>ex</sub>), Exergy Destruction (Ė<sub>destruction</sub>) and Overall Exergy Efficiency (ψ) at the Gas Inlet Temperature Optimum vs. the Duty-Retention Factor φ.</em>
 </p>
